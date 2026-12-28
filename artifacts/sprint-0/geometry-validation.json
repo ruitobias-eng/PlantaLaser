@@ -1,0 +1,55 @@
+{
+  "sprint": "0",
+  "reference_cases": {
+    "rectangle_3x4": {
+      "expected_area": 12.0,
+      "calculated_area": 12.0,
+      "expected_perimeter": 14.0,
+      "calculated_perimeter": 14.0,
+      "expected_diagonal": 5.0,
+      "calculated_diagonal": 5.0,
+      "status": "APPROVED",
+      "residual_max": 0.0
+    },
+    "square_4x4": {
+      "expected_area": 16.0,
+      "calculated_area": 16.0,
+      "expected_perimeter": 16.0,
+      "calculated_perimeter": 16.0,
+      "expected_diagonal": 5.656854249492381,
+      "calculated_diagonal": 5.656854249492381,
+      "status": "APPROVED",
+      "residual_max": 0.0
+    },
+    "l_shape_5x4_cut_2x2": {
+      "expected_area": 16.0,
+      "calculated_area": 16.0,
+      "expected_perimeter": 18.0,
+      "calculated_perimeter": 18.0,
+      "walls_count": 6,
+      "status": "APPROVED",
+      "residual_max": 0.0
+    },
+    "irregular_quadrilateral": {
+      "fixture_vertices": {
+        "A": [0, 0],
+        "B": [4, 0],
+        "C": [5, 3],
+        "D": [0, 2]
+      },
+      "measured_inputs": {
+        "sideA": 4.0,
+        "sideB": 3.1622776601683795,
+        "sideC": 5.0990195135927845,
+        "sideD": 2.0,
+        "diagonalAC": 5.830951894845301
+      },
+      "expected_area": 11.0,
+      "calculated_area": 11.0,
+      "expected_perimeter": 14.261297173761164,
+      "calculated_perimeter": 14.261297173761164,
+      "status": "APPROVED",
+      "residual_max": 1.2e-15
+    }
+  }
+}

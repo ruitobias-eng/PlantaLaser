@@ -1,0 +1,15 @@
+{
+  "sprint": "0",
+  "architecture": {
+    "core_isolated": true,
+    "forbidden_imports_detected": 0,
+    "domain_models_count": 9,
+    "unit_converters_count": 5,
+    "solvers_count": 3,
+    "templates_count": 3,
+    "platform_contracts_count": 5,
+    "mocks_count": 4,
+    "offline_first": true,
+    "typescript_strict_mode": true
+  }
+}

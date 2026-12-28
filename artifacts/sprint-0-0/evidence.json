@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-27T18:41:20.000Z",
+  "audit": {
+    "os": "Debian GNU/Linux 12 (bookworm) x86_64",
+    "kernel": "4.19.0-gvisor",
+    "workdir": "/app/applet",
+    "tools": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "git": "git version 2.39.5"
+    },
+    "git_status": {
+      "is_git_repository": false,
+      "message": "Direct worktree execution without active .git"
+    },
+    "hardware_dependencies_deferred": [
+      "Capacitor",
+      "ARCore Native SDK",
+      "Three.js",
+      "Bluetooth BLE Plugins"
+    ],
+    "sprint": "0",
+    "version": "1.1",
+    "status": "APPROVED_FOR_INITIALIZATION"
+  }
+}

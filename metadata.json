@@ -1,0 +1,6 @@
+{
+  "name": "PlantaLaser Pro",
+  "description": "Levantamento arquitetônico profissional com CAD 2D, trena digital e motor geométrico de alta precisão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
